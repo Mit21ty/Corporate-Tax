@@ -1034,7 +1034,7 @@
 
     // OWNER SETUP: replace only the empty string below with your deployed Apps Script /exec URL.
     // Never put a Gemini API key or other secrets into this public HTML file.
-    const TAX_BACKEND_URL = 'https://script.google.com/macros/s/AKfycbws_0HtcCG2pbW4dH3Ui7z6ja3sYJLycA-czJlfFUOqYz_lQP0oUMTHedJFlWdSmDfU/exec';
+   const TAX_BACKEND_URL = 'https://script.google.com/macros/s/AKfycby1UNEn49J8ilRnsDyWJfAE46MRaGgxnZC0PWJZa3u5yOaNQqh88AQBNL3HnTsa39fyFQ/exec';
     const taxPending = new Map();
     let aadabSending=false, lastAadabSaved='', chatBusy=false, chatHistory=[];
     function escapeTaxHtml(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
